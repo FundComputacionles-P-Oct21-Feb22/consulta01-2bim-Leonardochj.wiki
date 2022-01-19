@@ -147,12 +147,71 @@
 ### Su nombre era Impish Indri, fue lanzado el 14 de octubre de 2021 y termino en julio de 2022.
 ## Versión 22.04:
 ### Su nombre era Jammy Jellyfish, fue lanzado el 21 de abril de 2022 y termino en abril de 2027.
+# Versiones de la distribución de GNU/Linux Fedora
+## Las versiones que no tienen soporte son:
+### versión 22 lanzado el 26 de mayo de 2015.
+### versión 23 lanzado el 3 de noviembre de 2015.
+### versión 24 lanzado el 21 de junio de 2016.
+### versión 25 lanzado el 22 de noviembre de 2016.
+### versión 26 lanzado el 11 de julio de 2017.
+### versión 27 lanzado el 15 de noviembre de 2017.
+### versión 28 lanzado el 1 de mayo de 2018.
+### versión 29 lanzado el 30 de octubre de 2018.
+### versión 30 lanzado el 30 de abril de 2019.
+### versión 31 lanzado el 29 de octubre de 2019.
+### versión 32 lanzado el 28 de abril de 2020.
+## Las versiones que si tienen soporte:
+### versión 33 lanzado el 27 de octubre de 2020.
+### versión 34 lanzado el 27 de abril de 2021.
+## Las versión actual es:
+### versión 35 lanzado el 2 de noviembre de 2021.
+## La versión en desarrollo es:
+### versión 36 lanzado el 19 de abril de 2022.
+# Versiones de la distribución de MacOs:
+## Versión Mac OS X Server: 
+### Su nombre de código fue Hera, no tuvo un anuncio, su lanzamiento fue el 16 de marzo de 1999 y su versión más reciente fue la 1.2v3 el 27 de octubre de 2000.
+## Versión Beta pública:
+### Su nombre de código fue Kodiak, no tuvo un anuncio, su lanzamiento fue el 13 de septiembre de 2000 y no hubo versiones recientes.
+## Versión 10.0:
+### Su nombre de código fue Cheetah, no tuvo un anuncio, su lanzamiento fue el 24 de marzo de 2001 y su versión más reciente fue la 10.0.4 el 22 de junio de 2001.
+## Versión 10.1:
+### Su nombre de código fue Puma, su anuncio fue el 18 de julio de 2001, su lanzamiento fue el 25 de septiembre de 2001 y su versión más reciente fue la 10.1.5 el 6 de junio de 2002.
+## Versión 10.2:	
+### Su nombre de código fue Jaguar, su anuncio fue el 6 de mayo de 2002, su lanzamiento fue el 24 de agosto de 2002 y su versión más reciente fue la 10.2.8 el 3 de octubre de 2003.
+## Versión 10.3:
+### Su nombre de código fue Panther, su anuncio fue el 23 de junio de 2003, su lanzamiento fue el 24 de octubre de 2003 y su versión más reciente fue la	10.3.9 el 15 de abril de 2005.
+## Versión 10.4:
+### Su nombre de código fue Tiger, su anuncio fue el 4 de mayo de 2004, su lanzamiento fue el 29 de abril de 2005 y su versión más reciente fue la 10.4.11 el 14 de noviembre de 2007.
+## Versión 10.5:
+### Su nombre de código fue Leopard, su anuncio fue el 26 de junio de 2007, su lanzamiento fue el 26 de octubre de 2007 y su versión más reciente fue la 	10.5.8 el 5 de agosto de 2009.
+## Versión 10.6:
+### Su nombre de código fue Snow Leopard, su anuncio fue el 8 de junio de 2008, su lanzamiento fue el 28 de agosto de 2009 y su versión más reciente fue la 10.6.8 el 23 de junio de 2011.
+## Versión 10.7:
+### Su nombre de código fue Lion, su anuncio fue el 20 de octubre de 2010, su lanzamiento fue el 20 de julio de 2011 y la versión más reciente fue la 10.7.5 el 19 de septiembre de 2012.
+## Versión 10.8:
+### Su nombre de código fue Mountain Lion, su anuncio fue el 16 de febrero de 2012, su lanzamiento fue el 25 de julio de 2012 y la versión más reciente fue la 10.8.5 el 12 de septiembre de 2013.
+## Versión 10.9:
+### Su nombre de código fue Mavericks, su anuncio fue el 10 de junio de 2013, su lanzamiento fue el 22 de octubre del 2013 y su versión más reciente fue la 10.9.5 el 17 de septiembre de 2014.
+## Versión 10.10:
+### Su nombre de código fue Yosemite, su anuncio fue el 2 de junio de 2014, su lanzamiento fue el 16 de octubre de 2014 y su versión más reciente fue la 10.10.5 el 13 de agosto de 2015.
+## Versión 10.11:
+### Su nombre de código fue El Capitan, su anuncio fue el 8 de junio de 2015, su lanzamiento fue el 30 de septiembre de 2015 y su versión más reciente fue la 10.11.6 el 18 de julio de 2016.
+## Versión 10.12:
+### Su nombre de código fue Sierra, su anuncio fue el 13 de junio de 2016, su lanzamiento fue el 20 de septiembre de 2016 y su versión más reciente fue la 10.12.6 el 19 de julio de 2017.
+## Versión 10.13:
+### Su nombre de código fue High Sierra, su anuncio fue el 5 de junio de 2017, su lanzamiento fue el 25 de septiembre de 2017 y la versión más reciente fue la 10.13.6 el 9 de julio de 2018.
+## Versión 10.14:
+### Su nombre de código fue Mojave, su anuncio fue el 4 de junio de 2018, su lanzamiento fue el 24 de septiembre de 2018 y la versión más reciente 10.14.6 el 22 de julio de 2019.
+## Versión 10.15:
+### Su nombre de código fue Catalina, su anuncio fue el 3 de junio de 2019, su lanzamiento fue el 7 de octubre de 2019 y su versión más reciente fue la 10.15.7 el 24 de septiembre de 2020.
+## Versión 11.0:
+### Su nombre de código fue Big Sur, su anuncio fue el 22 de junio de 2020, su lanzamiento fue el 12 de noviembre de 2020 y su versión más reciente fue la 11.6 el 13 de septiembre de 2021.
+## Versión 12.0:
+### Su nombre de código fue Monterey, su anuncio fue el 7 de junio de 2021, su lanzamiento fue el 25 de octubre de 2021 y su versión más reciente fue la 12.0 el 25 de octubre de 2021.
 # Bibliografías:
 ### https://www.adslzone.net/esenciales/windows-10/versiones-windows/
 ### https://es.wikipedia.org/wiki/Microsoft_Windows
 ### https://es.wikipedia.org/wiki/Debian_GNU/Linux
 ### https://es.wikipedia.org/wiki/Ubuntu
-
-
-
-
+### https://es.wikipedia.org/wiki/Fedora_(distribuci%C3%B3n_Linux)
+### https://es.wikipedia.org/wiki/MacOS
